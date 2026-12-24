@@ -1,0 +1,11 @@
+store_id,store_name,region,orders,net_sales
+STR-010,NovaMart Jaipur Store 10,North,4,24976.45
+STR-035,NovaMart Nellore Store 35,South,4,20970.86
+STR-045,NovaMart Mysuru Store 45,South,3,18129.8
+STR-005,NovaMart Mysuru Store 05,South,4,17596.26
+STR-040,NovaMart Bhopal Store 40,Central,4,16537.99
+STR-020,NovaMart Bhopal Store 20,Central,4,15755.27
+STR-050,NovaMart Jaipur Store 50,North,3,14568.77
+STR-025,NovaMart Mysuru Store 25,South,4,12950.16
+STR-030,NovaMart Jaipur Store 30,North,4,11557.56
+STR-015,NovaMart Nellore Store 15,South,4,7962.52

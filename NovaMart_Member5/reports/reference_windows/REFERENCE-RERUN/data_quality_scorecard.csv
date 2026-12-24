@@ -1,0 +1,7 @@
+metric,value
+source_rows,50
+valid_rows,38
+rejected_rows,12
+duplicate_order_id_rows_beyond_first,0
+rows_with_missing_mandatory_values,1
+valid_percentage,76.0

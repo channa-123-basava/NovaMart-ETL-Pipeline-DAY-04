@@ -1,0 +1,2 @@
+run_id,observed_pipeline_status,recommended_status,reason
+REFERENCE-B1,partial_success,partial_success,Valid rows reconciled; rejected rows retained

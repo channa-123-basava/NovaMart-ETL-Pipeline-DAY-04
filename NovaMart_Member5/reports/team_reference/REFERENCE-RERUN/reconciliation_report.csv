@@ -1,0 +1,14 @@
+check,expected,actual,status
+source = accepted + rejected,50,50,PASS
+accepted unique nonblank order IDs,38,38,PASS
+audit source rows,50,50,PASS
+audit accepted rows,38,38,PASS
+audit rejected rows,12,12,PASS
+warehouse rejected rows for selected run,12,12,PASS
+rejections carry a reason,12,12,PASS
+accepted = inserted + updated + skipped,38,38,PASS
+nonnegative loading counters,True,True,PASS
+audit loaded count,0,0,PASS
+accepted rows with source/warehouse discrepancies,0,0,PASS
+selected batch expected net sales vs matched warehouse,161005.64,161005.64,PASS
+actual target rows inserted by selected run,0,0,PASS

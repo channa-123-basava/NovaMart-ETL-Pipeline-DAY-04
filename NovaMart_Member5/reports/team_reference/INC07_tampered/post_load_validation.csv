@@ -1,0 +1,6 @@
+check,expected,actual,status
+P01 Orphan foreign references,0,0,PASS
+P02 Invalid or missing quantity,0,0,PASS
+P03 Invalid or inconsistent money,0,1,FAIL
+P04 Duplicate order IDs,0,0,PASS
+P05 Missing business keys,0,0,PASS
