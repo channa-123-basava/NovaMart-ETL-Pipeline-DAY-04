@@ -1,0 +1,51 @@
+﻿store_id,store_name,city,region
+STR-001,NovaMart Chennai Store 01, CHENNAI ,South
+STR-002,NovaMart Visakhapatnam Store 02,Visakhapatnam,South
+STR-003,NovaMart Delhi Store 03,Delhi,North
+STR-004,NovaMart Bhubaneswar Store 04,Bhubaneswar,East
+STR-005,NovaMart Mysuru Store 05,Mysuru,South
+STR-006,NovaMart Lucknow Store 06,Lucknow,North
+STR-007,NovaMart Bengaluru Store 07, BENGALURU ,South
+STR-008,NovaMart Vijayawada Store 08,Vijayawada,South
+STR-009,NovaMart Pune Store 09,Pune,West
+STR-010,NovaMart Jaipur Store 10,Jaipur,North
+STR-011,NovaMart Kochi Store 11,Kochi,South
+STR-012,NovaMart Nagpur Store 12,Nagpur,West
+STR-013,NovaMart Indore Store 13,Indore,Central
+STR-014,NovaMart Hyderabad Store 14,hyderabad,South
+STR-015,NovaMart Nellore Store 15, NELLORE ,South
+STR-016,NovaMart Mumbai Store 16,Mumbai,West
+STR-017,NovaMart Kolkata Store 17,Kolkata,East
+STR-018,NovaMart Coimbatore Store 18,Coimbatore,South
+STR-019,NovaMart Ahmedabad Store 19,Ahmedabad,West
+STR-020,NovaMart Bhopal Store 20,Bhopal,Central
+STR-021,NovaMart Chennai Store 21,Chennai,South
+STR-022,NovaMart Visakhapatnam Store 22,Visakhapatnam,South
+STR-023,NovaMart Delhi Store 23,Delhi,North
+STR-024,NovaMart Bhubaneswar Store 24,Bhubaneswar,East
+STR-025,NovaMart Mysuru Store 25,Mysuru,South
+STR-026,NovaMart Lucknow Store 26,Lucknow,North
+STR-027,NovaMart Bengaluru Store 27,Bengaluru,South
+STR-028,NovaMart Vijayawada Store 28,Vijayawada,South
+STR-029,NovaMart Pune Store 29,Pune,West
+STR-030,NovaMart Jaipur Store 30,Jaipur,North
+STR-031,NovaMart Kochi Store 31,Kochi,South
+STR-032,NovaMart Nagpur Store 32,Nagpur,West
+STR-033,NovaMart Indore Store 33,Indore,Central
+STR-034,NovaMart Hyderabad Store 34,Hyderabad,South
+STR-035,NovaMart Nellore Store 35,nellore,South
+STR-036,NovaMart Mumbai Store 36,Mumbai,West
+STR-037,NovaMart Kolkata Store 37,Kolkata,East
+STR-038,NovaMart Coimbatore Store 38,Coimbatore,South
+STR-039,NovaMart Ahmedabad Store 39,Ahmedabad,West
+STR-040,NovaMart Bhopal Store 40,Bhopal,Central
+STR-041,NovaMart Chennai Store 41, CHENNAI ,South
+STR-042,NovaMart Visakhapatnam Store 42, VISAKHAPATNAM ,South
+STR-043,NovaMart Delhi Store 43,Delhi,North
+STR-044,NovaMart Bhubaneswar Store 44,Bhubaneswar,East
+STR-045,NovaMart Mysuru Store 45,Mysuru,South
+STR-046,NovaMart Lucknow Store 46,Lucknow,North
+STR-047,NovaMart Bengaluru Store 47,bengaluru,South
+STR-048,NovaMart Vijayawada Store 48,Vijayawada,South
+STR-049,NovaMart Pune Store 49,Pune,West
+STR-050,NovaMart Jaipur Store 50,Jaipur,North

@@ -1,0 +1,51 @@
+﻿product_id,product_name,category,standard_price,active_flag
+PRD-001,Electronics Product 001,Electronics,499.00,Y
+PRD-002,Home Product 002,Home,799.00,Y
+PRD-003,Grocery Product 003,Grocery,1299.00,Y
+PRD-004,Clothing Product 004,Clothing,1599.00,Y
+PRD-005,Beauty Product 005,Beauty,2499.00,Y
+PRD-006,Sports Product 006,Sports,3499.00,Y
+PRD-007,Electronics Product 007,ELECTRONICS,599.00,Y
+PRD-008,Home Product 008,Home,999.00,Y
+PRD-009,Grocery Product 009, Grocery ,499.00,Y
+PRD-010,Clothing Product 010,Clothing,799.00,Y
+PRD-011,Beauty Product 011,Beauty,1299.00,Y
+PRD-012,Sports Product 012,Sports,1599.00,Y
+PRD-013,Electronics Product 013,Electronics,2499.00,Y
+PRD-014,Home Product 014,HOME,3499.00,Y
+PRD-015,Grocery Product 015,Grocery,599.00,Y
+PRD-016,Clothing Product 016,Clothing,999.00,Y
+PRD-017,Beauty Product 017,Beauty,499.00,Y
+PRD-018,Sports Product 018, Sports ,799.00,Y
+PRD-019,Electronics Product 019,Electronics,1299.00,Y
+PRD-020,Home Product 020,Home,1599.00,Y
+PRD-021,Grocery Product 021,GROCERY,2499.00,Y
+PRD-022,Clothing Product 022,Clothing,3499.00,Y
+PRD-023,Beauty Product 023,Beauty,599.00,Y
+PRD-024,Sports Product 024,Sports,999.00,Y
+PRD-025,Electronics Product 025,Electronics,499.00,Y
+PRD-026,Home Product 026,Home,799.00,Y
+PRD-027,Grocery Product 027, Grocery ,1299.00,Y
+PRD-028,Clothing Product 028,CLOTHING,1599.00,Y
+PRD-029,Beauty Product 029,Beauty,2499.00,Y
+PRD-030,Sports Product 030,Sports,3499.00,Y
+PRD-031,Electronics Product 031,Electronics,599.00,Y
+PRD-032,Home Product 032,Home,999.00,Y
+PRD-033,Grocery Product 033,Grocery,499.00,Y
+PRD-034,Clothing Product 034,Clothing,799.00,Y
+PRD-035,Beauty Product 035,BEAUTY,1299.00,Y
+PRD-036,Sports Product 036, Sports ,1599.00,Y
+PRD-037,Electronics Product 037,Electronics,2499.00,Y
+PRD-038,Home Product 038,Home,3499.00,Y
+PRD-039,Grocery Product 039,Grocery,599.00,Y
+PRD-040,Clothing Product 040,Clothing,999.00,Y
+PRD-041,Beauty Product 041,Beauty,499.00,Y
+PRD-042,Sports Product 042,SPORTS,799.00,Y
+PRD-043,Electronics Product 043,Electronics,1299.00,Y
+PRD-044,Home Product 044,Home,1599.00,Y
+PRD-045,Grocery Product 045, Grocery ,2499.00,Y
+PRD-046,Clothing Product 046,Clothing,3499.00,Y
+PRD-047,Beauty Product 047,Beauty,599.00,Y
+PRD-048,Sports Product 048,Sports,999.00,Y
+PRD-049,Electronics Product 049,ELECTRONICS,499.00,Y
+PRD-050,Home Product 050,Home,799.00,N

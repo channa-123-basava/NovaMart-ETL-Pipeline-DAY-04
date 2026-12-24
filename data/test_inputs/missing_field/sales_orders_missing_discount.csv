@@ -1,0 +1,3 @@
+﻿order_id,order_date,customer_id,product_id,quantity,unit_price,store_id
+INC-001,2026-12-24,CUS-001,PRD-001,1,499.00,STR-001
+INC-002,2026-12-24,CUS-002,PRD-002,2,799.00,STR-002

@@ -1,0 +1,26 @@
+﻿dataset_or_table,column,expected_type,rule_or_meaning
+sales_orders.csv,order_id,string,Required; unique business key; blank/duplicate rejected.
+sales_orders.csv,order_date,date,Required; ISO YYYY-MM-DD; invalid dates rejected.
+sales_orders.csv,customer_id,string,Required; must exist in customers.csv.
+sales_orders.csv,product_id,string,Required; must exist and be active in products.csv.
+sales_orders.csv,quantity,integer,Required; positive whole number.
+sales_orders.csv,unit_price,"decimal(12,2)",Required; strictly greater than zero.
+sales_orders.csv,discount,"decimal(12,2)",Required; non-negative and not greater than quantity × unit_price.
+sales_orders.csv,store_id,string,Required; must exist in stores.csv.
+customers.csv,customer_id,string,Primary key; unique and required.
+customers.csv,customer_name,string,Required; trim leading/trailing spaces.
+customers.csv,email,string,Required in sample data; syntactically valid email.
+customers.csv,city,string,Required; trim and standardise city casing.
+customers.csv,registration_date,date,Required; ISO YYYY-MM-DD.
+products.csv,product_id,string,Primary key; unique and required.
+products.csv,product_name,string,Required.
+products.csv,category,string,Required; trim and standardise category values.
+products.csv,standard_price,"decimal(12,2)",Positive reference price.
+products.csv,active_flag,string,Y or N; only Y may be loaded into accepted sales.
+stores.csv,store_id,string,Primary key; unique and required.
+stores.csv,store_name,string,Required.
+stores.csv,city,string,Required; trim and standardise city casing.
+stores.csv,region,string,Required; standardise casing.
+transformed sales,gross_amount,"decimal(14,2)",Derived: quantity × unit_price; do not take from source.
+transformed sales,net_sales,"decimal(14,2)",Derived: gross_amount − discount; do not take from source.
+audit,run_id,string/UUID,Unique identifier for every attempted pipeline execution.

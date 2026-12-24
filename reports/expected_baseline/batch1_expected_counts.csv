@@ -1,0 +1,10 @@
+﻿metric,expected_value,notes
+sales_orders_source_rows,50,50 data rows; header excluded
+sales_orders_row_validations_pass,38,Rows 1–38 in the CSV data section
+sales_orders_row_validations_reject,12,Rows 39–50 in the CSV data section are deliberate test failures
+customers_source_rows,50,All master records supplied
+products_source_rows,50,PRD-050 is intentionally inactive
+stores_source_rows,50,All store records supplied
+batch2_source_rows,20,10 existing order IDs plus 10 new order IDs
+batch2_existing_order_ids,10,ORD-0001 through ORD-0010
+batch2_new_order_ids,10,ORD-0051 through ORD-0060
