@@ -1,0 +1,45 @@
+{
+  "batch_name": "novamart_day04_batch1",
+  "source": {
+    "raw_dir": "data/raw",
+    "sales_file": "sales_orders.csv",
+    "customers_file": "customers.csv",
+    "products_file": "products.csv",
+    "stores_file": "stores.csv",
+    "batch2_sales_file": "data/batch2/sales_orders_batch2.csv"
+  },
+  "output": {
+    "processed_dir": "data/processed",
+    "reports_dir": "reports",
+    "logs_dir": "logs"
+  },
+  "validation": {
+    "required_sales_columns": [
+      "order_id",
+      "order_date",
+      "customer_id",
+      "product_id",
+      "quantity",
+      "unit_price",
+      "discount",
+      "store_id"
+    ],
+    "date_format": "YYYY-MM-DD",
+    "currency_decimal_places": 2,
+    "unknown_or_inactive_product_policy": "reject_and_flag_for_review",
+    "empty_sales_file_policy": "fail_with_clear_error"
+  },
+  "loading": {
+    "target_database": "NovaMart_ETL_DB",
+    "unique_business_key": "order_id",
+    "existing_order_policy": "skip_if_identical; update_only_if_team_agrees_and_logs_update",
+    "use_transaction_or_staging": true
+  },
+  "database_env": {
+    "host": "MYSQL_HOST",
+    "port": "MYSQL_PORT",
+    "database": "MYSQL_DATABASE",
+    "user": "MYSQL_USER",
+    "password": "MYSQL_PASSWORD"
+  }
+}
