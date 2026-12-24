@@ -1,0 +1,2 @@
+run_id,environment,checks_passed,checks_failed,reporting_rows,qa_status
+REFERENCE-RERUN,SQLite reference warehouse using committed team CSVs,18,0,38,PASS

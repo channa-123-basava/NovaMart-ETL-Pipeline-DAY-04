@@ -1,0 +1,5 @@
+baseline: PASS; failed checks=0
+rerun: PASS; failed checks=0
+incremental: PASS; failed checks=0
+INC07_tampered: FAIL (expected for injected incident); failed checks=3
+INC07_restored: PASS; failed checks=0

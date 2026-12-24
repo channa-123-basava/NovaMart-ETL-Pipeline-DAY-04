@@ -1,0 +1,14 @@
+
+========== VALIDATION RESULTS ==========
+Total records   : 20
+Valid records   : 20
+Rejected records: 0
+
+========== TRANSFORMATION RESULTS ==========
+Transformed records: 20
+Total gross amount : 99198.95
+Total net sales    : 93918.53
+REFERENCE-B1 {'run': 'REFERENCE-B1', 'source': 50, 'valid': 38, 'rejected': 12, 'inserted': 38, 'skipped': 0, 'warehouse_orders': 38, 'warehouse_net_sales': Decimal('161005.64'), 'qa': 'PASS'}
+REFERENCE-RERUN {'run': 'REFERENCE-RERUN', 'source': 50, 'valid': 38, 'rejected': 12, 'inserted': 0, 'skipped': 38, 'warehouse_orders': 38, 'warehouse_net_sales': Decimal('161005.64'), 'qa': 'PASS'}
+REFERENCE-B2 {'run': 'REFERENCE-B2', 'source': 20, 'valid': 20, 'rejected': 0, 'inserted': 10, 'skipped': 10, 'warehouse_orders': 48, 'warehouse_net_sales': Decimal('194820.89'), 'qa': 'PASS'}
+INC-07 detected: 3 failed checks; recovery PASS

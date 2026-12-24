@@ -1,0 +1,14 @@
+test_baseline_and_all_ten_sql_queries (test_member5.Member5Tests.test_baseline_and_all_ten_sql_queries) ... ok
+test_equal_total_but_wrong_individual_orders (test_member5.Member5Tests.test_equal_total_but_wrong_individual_orders) ... ok
+test_inc07_tampered_total_then_restore (test_member5.Member5Tests.test_inc07_tampered_total_then_restore) ... ok
+test_incremental_new_and_existing (test_member5.Member5Tests.test_incremental_new_and_existing) ... ok
+test_missing_rejection_reason (test_member5.Member5Tests.test_missing_rejection_reason) ... ok
+test_missing_warehouse_record (test_member5.Member5Tests.test_missing_warehouse_record) ... ok
+test_no_audit_record (test_member5.Member5Tests.test_no_audit_record) ... ok
+test_repeated_delivery_skipped_existing (test_member5.Member5Tests.test_repeated_delivery_skipped_existing) ... ok
+test_source_audit_count_mismatch (test_member5.Member5Tests.test_source_audit_count_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.018s
+
+OK

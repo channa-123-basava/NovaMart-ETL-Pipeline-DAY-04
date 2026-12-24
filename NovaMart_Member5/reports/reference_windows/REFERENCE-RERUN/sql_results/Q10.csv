@@ -1,0 +1,3 @@
+run_id,status,source_row_count,valid_row_count,rejected_row_count,loaded_row_count,inserted_count,updated_count,skipped_duplicate_count
+REFERENCE-B1,partial_success,50,38,12,38,38,0,0
+REFERENCE-RERUN,partial_success,50,38,12,0,0,0,38

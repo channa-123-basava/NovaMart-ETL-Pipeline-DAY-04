@@ -1,0 +1,23 @@
+digraph Pipeline {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.42, label="NovaMart Day 04 — ETL architecture", labelloc=t, fontname="DejaVu Sans", fontsize=21];
+  node [shape=box, style="rounded,filled", color="#33566d", fillcolor="#e7f0f7", fontname="DejaVu Sans", fontsize=12, margin="0.18,0.14"];
+  edge [color="#617586", fontname="DejaVu Sans", fontsize=10];
+  raw [label="Source CSV files\nSales · Customers · Products · Stores"];
+  extract [label="Member 1\nExtract and profile"];
+  valid [label="Member 2\nValidate and transform"];
+  rejected [label="Rejected records\nReasons and run ID",fillcolor="#fce8dd",color="#b86c49"];
+  load [label="Member 3\nMySQL loading / unique keys"];
+  audit [label="Member 4\nAudit log · run ID · counts · errors\nOrchestration and recovery",fillcolor="#f1f0ff",color="#7262a4"];
+  warehouse [label="MySQL warehouse\nSales and master tables"];
+  qa [label="Member 5\nReconcile counts and net sales\nPost-load integrity checks",fillcolor="#d8f3e5",color="#23865a",penwidth=2];
+  results [label="SQL analytics · Scorecard\nFinal reporting dataset",fillcolor="#d8f3e5",color="#23865a"];
+  raw -> extract -> valid -> load -> warehouse -> qa -> results;
+  valid -> rejected [label="quarantine"];
+  rejected -> qa;
+  audit -> qa [label="run controls"];
+  audit -> extract [style=dashed,constraint=false];
+  audit -> load [style=dashed,constraint=false];
+  valid -> qa [label="accepted CSV"];
+  raw -> qa [style=dashed,label="source totals"];
+  {rank=same; rejected; load; audit}
+}
