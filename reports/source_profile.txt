@@ -1,0 +1,125 @@
+========================================================================================
+NOVAMART DAY 04 ETL PIPELINE - SOURCE DATA EXTRACTION & PROFILING REPORT
+Owner: Member 1 - Source Data and Extraction
+Generated (UTC): 2026-12-24T09:00:32+00:00
+========================================================================================
+
+1. DATASET OVERVIEW AND FILE INTEGRITY
+----------------------------------------------------------------------------------------
+     dataset      source_file  row_count  column_count  file_size_bytes  total_null_cells  whitespace_cells  full_row_duplicates  duplicate_key_count
+sales_orders sales_orders.csv         50             8             3105                 1                 0                    0                    0
+   customers    customers.csv         50             5             3349                 0                 8                    0                    0
+    products     products.csv         50             5             2400                 0                 5                    0                    0
+      stores       stores.csv         50             4             2542                 0                 5                    0                    0
+
+SHA-256 Checksums (Read-Only Source Verification):
+  sales_orders.csv       98edacaa72e9962b0774c1a3554aa0f7901a883ce49a8e20c51888255e041a77
+  customers.csv          c4ebe009441c4317e51d4eeb6b2af557892ec12605aad141f5e015453e5ed414
+  products.csv           ba8688417f34ca795a88db976f9ee1513a490c6582dc70b9385e6ffcdc385070
+  stores.csv             c8530a524adc0d955f3dff75edffb5968737478f5f6819f202837b8e53a4f81c
+
+2. COLUMN NAMES, DATA TYPES AND QUALITY NOTES
+----------------------------------------------------------------------------------------
+     dataset       column_name extracted_dtype inferred_dtype  non_null_count  null_count  unique_non_null_count                                                                                                   notes
+sales_orders          order_id             str            str              49           1                     49                                                                                     1 null key value(s)
+sales_orders        order_date             str            str              50           0                     21                                                                     invalid ISO date(s): ['2026-02-30']
+sales_orders       customer_id             str            str              50           0                     50                                                                                                      OK
+sales_orders        product_id             str            str              50           0                     40                                                                                                      OK
+sales_orders          quantity             str            str              50           0                      8                                        non-numeric value(s): ['three']; 2 non-positive numeric value(s)
+sales_orders        unit_price             str        float64              50           0                     23                                                                                   1 zero price value(s)
+sales_orders          discount             str        float64              50           0                     25                                                                                     1 negative value(s)
+sales_orders          store_id             str            str              50           0                     19                                                                                                      OK
+   customers       customer_id             str            str              50           0                     50                                                                                                      OK
+   customers     customer_name             str            str              50           0                     50                                                                                                      OK
+   customers             email             str            str              50           0                     50                                                                                                      OK
+   customers              city             str            str              50           0                     24 8 value(s) with leading/trailing spaces; inconsistent casing/spacing (24 raw variants -> 20 normalized)
+   customers registration_date             str            str              50           0                     50                                                                                                      OK
+    products        product_id             str            str              50           0                     50                                                                                                      OK
+    products      product_name             str            str              50           0                     50                                                                                                      OK
+    products          category             str            str              50           0                     14  5 value(s) with leading/trailing spaces; inconsistent casing/spacing (14 raw variants -> 6 normalized)
+    products    standard_price             str        float64              50           0                      8                                                                                                      OK
+    products       active_flag             str            str              50           0                      2                                                              1 inactive product(s) with active_flag='N'
+      stores          store_id             str            str              50           0                     50                                                                                                      OK
+      stores        store_name             str            str              50           0                     50                                                                                                      OK
+      stores              city             str            str              50           0                     26 5 value(s) with leading/trailing spaces; inconsistent casing/spacing (26 raw variants -> 20 normalized)
+      stores            region             str            str              50           0                      5                                                                                                      OK
+
+3. MISSING VALUES AND WHITESPACE ANALYSIS
+----------------------------------------------------------------------------------------
+     dataset      source_file       column_name  row_count  non_null_count  null_count  null_pct  whitespace_only_count  leading_trailing_space_count
+sales_orders sales_orders.csv          order_id         50              49           1       2.0                      0                             0
+sales_orders sales_orders.csv        order_date         50              50           0       0.0                      0                             0
+sales_orders sales_orders.csv       customer_id         50              50           0       0.0                      0                             0
+sales_orders sales_orders.csv        product_id         50              50           0       0.0                      0                             0
+sales_orders sales_orders.csv          quantity         50              50           0       0.0                      0                             0
+sales_orders sales_orders.csv        unit_price         50              50           0       0.0                      0                             0
+sales_orders sales_orders.csv          discount         50              50           0       0.0                      0                             0
+sales_orders sales_orders.csv          store_id         50              50           0       0.0                      0                             0
+   customers    customers.csv       customer_id         50              50           0       0.0                      0                             0
+   customers    customers.csv     customer_name         50              50           0       0.0                      0                             0
+   customers    customers.csv             email         50              50           0       0.0                      0                             0
+   customers    customers.csv              city         50              50           0       0.0                      0                             8
+   customers    customers.csv registration_date         50              50           0       0.0                      0                             0
+    products     products.csv        product_id         50              50           0       0.0                      0                             0
+    products     products.csv      product_name         50              50           0       0.0                      0                             0
+    products     products.csv          category         50              50           0       0.0                      0                             5
+    products     products.csv    standard_price         50              50           0       0.0                      0                             0
+    products     products.csv       active_flag         50              50           0       0.0                      0                             0
+      stores       stores.csv          store_id         50              50           0       0.0                      0                             0
+      stores       stores.csv        store_name         50              50           0       0.0                      0                             0
+      stores       stores.csv              city         50              50           0       0.0                      0                             5
+      stores       stores.csv            region         50              50           0       0.0                      0                             0
+
+4. DUPLICATE ANALYSIS (FULL-ROW AND KEY LEVEL)
+----------------------------------------------------------------------------------------
+     dataset  row_count  key_column  unique_key_count  null_key_count  full_row_duplicate_extra  duplicate_key_extra status
+sales_orders         50    order_id                49               1                         0                    0     OK
+   customers         50 customer_id                50               0                         0                    0     OK
+    products         50  product_id                50               0                         0                    0     OK
+      stores         50    store_id                50               0                         0                    0     OK
+
+5. SCHEMA CHECKS AND WARNINGS
+----------------------------------------------------------------------------------------
+  [sales_orders] expected_schema_matched=Y | unexpected_columns=None | warnings=None
+  [customers] expected_schema_matched=Y | unexpected_columns=None | warnings=None
+  [products] expected_schema_matched=Y | unexpected_columns=None | warnings=None
+  [stores] expected_schema_matched=Y | unexpected_columns=None | warnings=None
+
+6. SAMPLE RECORDS (FIRST 5 ROWS PER DATASET)
+----------------------------------------------------------------------------------------
+
+--- sales_orders (8 columns, showing 5 rows) ---
+order_id order_date customer_id product_id quantity unit_price discount store_id
+ORD-0001 2026-12-01     CUS-001    PRD-003        4    1363.95   272.79  STR-005
+ORD-0002 2026-12-02     CUS-002    PRD-006        5    3499.00  1749.50  STR-010
+ORD-0003 2026-12-03     CUS-003    PRD-009        5     523.95   261.98  STR-015
+ORD-0004 2026-12-04     CUS-004    PRD-012        4    1678.95   335.79  STR-020
+ORD-0005 2026-12-05     CUS-005    PRD-015        4     628.95   125.79  STR-025
+
+--- customers (5 columns, showing 5 rows) ---
+customer_id customer_name                   email        city registration_date
+    CUS-001  Customer 001 customer001@example.com   Bengaluru        2024-01-12
+    CUS-002  Customer 002 customer002@example.com  HYDERABAD         2024-01-23
+    CUS-003  Customer 003 customer003@example.com    CHENNAI         2024-02-03
+    CUS-004  Customer 004 customer004@example.com  Vijayawada        2024-02-14
+    CUS-005  Customer 005 customer005@example.com     Nellore        2024-02-25
+
+--- products (5 columns, showing 5 rows) ---
+product_id            product_name    category standard_price active_flag
+   PRD-001 Electronics Product 001 Electronics         499.00           Y
+   PRD-002        Home Product 002        Home         799.00           Y
+   PRD-003     Grocery Product 003     Grocery        1299.00           Y
+   PRD-004    Clothing Product 004    Clothing        1599.00           Y
+   PRD-005      Beauty Product 005      Beauty        2499.00           Y
+
+--- stores (4 columns, showing 5 rows) ---
+store_id                      store_name          city region
+ STR-001       NovaMart Chennai Store 01      CHENNAI   South
+ STR-002 NovaMart Visakhapatnam Store 02 Visakhapatnam  South
+ STR-003         NovaMart Delhi Store 03         Delhi  North
+ STR-004   NovaMart Bhubaneswar Store 04   Bhubaneswar   East
+ STR-005        NovaMart Mysuru Store 05        Mysuru  South
+
+========================================================================================
+END OF SOURCE PROFILING REPORT (Raw source files were not modified.)
+========================================================================================
