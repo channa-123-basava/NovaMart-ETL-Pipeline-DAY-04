@@ -1,0 +1,13 @@
+﻿order_id,order_date,customer_id,product_id,quantity,unit_price,discount,store_id,rejection_reason
+,2026-12-10,CUS-039,PRD-001,1,499.0,0.0,STR-001,Missing order_id
+ORD-0040,2026-12-10,CUS-040,PRD-002,three,799.0,0.0,STR-002,Quantity must be numeric
+ORD-0041,2026-12-10,CUS-041,PRD-003,0,1299.0,0.0,STR-003,Quantity must be positive
+ORD-0042,2026-12-10,CUS-042,PRD-004,-2,1599.0,0.0,STR-004,Quantity must be positive; Discount exceeds gross amount
+ORD-0043,2026-12-10,CUS-043,PRD-005,1,0.0,0.0,STR-005,Unit price must be greater than zero
+ORD-0044,2026-12-10,CUS-044,PRD-006,1,3499.0,-10.0,STR-006,Discount cannot be negative
+ORD-0045,2026-12-10,CUS-045,PRD-007,1,599.0,600.0,STR-007,Discount exceeds gross amount
+ORD-0046,2026-02-30,CUS-046,PRD-008,1,999.0,0.0,STR-008,Invalid order_date
+ORD-0047,2026-12-10,CUS-999,PRD-009,1,499.0,0.0,STR-009,Unknown customer_id
+ORD-0048,2026-12-10,CUS-048,PRD-999,1,799.0,0.0,STR-010,Unknown product_id
+ORD-0049,2026-12-10,CUS-049,PRD-010,1,1299.0,0.0,STR-999,Unknown store_id
+ORD-0050,2026-12-10,CUS-050,PRD-050,1,999.0,0.0,STR-050,Inactive product
