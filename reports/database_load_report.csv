@@ -1,0 +1,6 @@
+run_id,batch_name,valid_row_count,inserted_count,updated_count,skipped_duplicate_count,loaded_row_count,rejected_row_count,status
+3758cdec-a33a-440d-ae13-c43b2ba89116,novamart_day04_batch1,38,0,0,0,0,12,failed
+e7263fb0-4942-4b70-a685-b3a1c070e800,novamart_day04_batch1,38,38,0,0,38,12,partial_success
+a4615dfa-8606-4003-80ef-7557d6303e90,novamart_day04_batch1,38,0,0,38,0,12,partial_success
+89cb888b-e501-4589-90f3-a2fdc7c90758,novamart_day04_batch2,20,10,0,10,10,0,success
+5a3e1151-cb90-45d4-a982-e232a01325bf,novamart_day04_batch2,20,0,0,20,0,0,success
