@@ -1,0 +1,12 @@
+﻿rejection_reason,rejected_count
+Quantity must be positive,2
+Discount exceeds gross amount,2
+Missing order_id,1
+Quantity must be numeric,1
+Unit price must be greater than zero,1
+Discount cannot be negative,1
+Invalid order_date,1
+Unknown customer_id,1
+Unknown product_id,1
+Unknown store_id,1
+Inactive product,1
